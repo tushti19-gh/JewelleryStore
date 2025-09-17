@@ -1,0 +1,20 @@
+<template>
+	<div class="slds-size_3-of-4">
+		<div class="slds-box slds-box_x-small slds-text-align_center slds-m-around_x-small">
+			Basic Carousel
+			<lightning-carousel>
+				<!-- Loop through productImagesList to display images -->
+				<template for:each={productImagesList} for:item="img">
+					<lightning-carousel-image
+						key={img.Id}
+						src={img.Product_Image__c}
+						description={img.Description}
+						alternative-text={img.Alt_Text__c}
+						href={img.Product_Image__c}
+					>
+					</lightning-carousel-image>
+				</template>
+			</lightning-carousel>
+		</div>
+	</div>
+</template>
